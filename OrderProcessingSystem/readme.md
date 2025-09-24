@@ -1,5 +1,4 @@
 
 ## Order Processing System: 
 
-### A class that manages customer orders. Initially, it includes methods for adding items to an order, calculating the total order cost, applying discounts, processing payments, and generating order confirmation emails. Students will need to refactor this class to separate these responsibilities.
-
+### Order tracks a list of order items, OrderCostCalculator calculates both gross and net cost of an order, PaymentProcessor processes a payment, and EmailService is used to send an email to the orderer.
